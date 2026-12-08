@@ -9,7 +9,7 @@ import {
   setupIonicReact,
 } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
-import { ellipse, square, triangle } from 'ionicons/icons';
+import { ellipse, musicalNotes, film } from 'ionicons/icons';
 import { Navigate, Route } from 'react-router-dom';
 
 import Tab1 from './pages/Tab1';
@@ -53,23 +53,26 @@ const App: React.FC = () => (
     <IonReactRouter>
       <IonTabs>
         <IonRouterOutlet>
+          {/* Tab 1: movies JSON from Week 14 WP endpoint */}
           <Route path="/tab1" element={<Tab1 />} />
+          {/* Tab 2: photo gallery (camera) */}
           <Route path="/tab2" element={<Tab2 />} />
+          {/* Tab 3: bands JSON from Week 14 WP endpoint */}
           <Route path="/tab3" element={<Tab3 />} />
           <Route path="/" element={<Navigate to="/tab1" replace />} />
         </IonRouterOutlet>
         <IonTabBar slot="bottom">
           <IonTabButton tab="tab1" href="/tab1">
-            <IonIcon aria-hidden="true" icon={triangle} />
-            <IonLabel>Tab 1</IonLabel>
+            <IonIcon aria-hidden="true" icon={film} />
+            <IonLabel>Movies</IonLabel>
           </IonTabButton>
           <IonTabButton tab="tab2" href="/tab2">
             <IonIcon aria-hidden="true" icon={ellipse} />
-            <IonLabel>Tab 2</IonLabel>
+            <IonLabel>Photos</IonLabel>
           </IonTabButton>
           <IonTabButton tab="tab3" href="/tab3">
-            <IonIcon aria-hidden="true" icon={square} />
-            <IonLabel>Tab 3</IonLabel>
+            <IonIcon aria-hidden="true" icon={musicalNotes} />
+            <IonLabel>Bands</IonLabel>
           </IonTabButton>
         </IonTabBar>
       </IonTabs>

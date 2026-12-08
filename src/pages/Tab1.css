@@ -1,0 +1,19 @@
+.endpoint-list {
+  padding: 8px 4px 24px;
+}
+
+.endpoint-list ion-card {
+  margin: 12px 10px;
+}
+
+.endpoint-card-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.endpoint-list p {
+  margin: 0;
+  line-height: 1.45;
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 76,
+    "date": "2026-11-24T18:11:20",
+    "slug": "blink-182",
+    "status": "publish",
+    "type": "band",
+    "link": "https://dev-cs-55-13-david-schreibstein.pantheonsite.io/band/blink-182/",
+    "title": {
+      "rendered": "Blink 182"
+    },
+    "acf": {
+      "band_name": "Blink 182",
+      "band_image": 77,
+      "most_popular_song": "All the Small Things",
+      "years_active": "1992-2005 and 2009-Present "
+    },
+    "image_url": "https://dev-cs-55-13-david-schreibstein.pantheonsite.io/wp-content/uploads/2026/11/Blink-182_2025_cropped_2.jpg"
+  }
+]
